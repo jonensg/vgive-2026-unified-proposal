@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#D9A95C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="54" y="62" width="182" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="84" y="86" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">職場精力</text>
+  <text x="54" y="180" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">國企養成</text>
+  <text x="54" y="238" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">高精力聖體</text>
+  <text x="54" y="300" font-family="Arial, sans-serif" font-size="24" fill="#F6E2B8">精英職場種草 · 圖文</text>
+  <text x="54" y="420" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">碗碗Gloria</text>
+  <text x="54" y="456" font-family="Arial, sans-serif" font-size="18" fill="#E9F4EE">Low-pressure authority, high-trust narrative</text>
+</svg>

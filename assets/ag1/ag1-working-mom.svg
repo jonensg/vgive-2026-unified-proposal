@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5E3B4D"/>
+      <stop offset="100%" stop-color="#C58EA0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="54" y="62" width="206" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.18"/>
+  <text x="86" y="86" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">媽媽人群共鳴</text>
+  <text x="54" y="182" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">30+ 事業媽媽</text>
+  <text x="54" y="240" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">高效日常</text>
+  <text x="54" y="300" font-family="Arial, sans-serif" font-size="24" fill="#F7DFE7">兼顧家庭與職場的穩定精力敘事</text>
+  <text x="54" y="418" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">梁爽爽</text>
+  <text x="54" y="456" font-family="Arial, sans-serif" font-size="18" fill="#F8E9EF">Emotion + trust + practical supplementation</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21443C"/>
+      <stop offset="100%" stop-color="#87B59A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="688" cy="112" r="54" fill="rgba(255,255,255,0.12)"/>
+  <rect x="52" y="60" width="156" height="34" rx="17" fill="#E8C98A"/>
+  <text x="80" y="83" font-family="Arial, sans-serif" font-size="18" fill="#17342E">VLOG</text>
+  <text x="52" y="182" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">30+ 東北女生</text>
+  <text x="52" y="240" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">發光日常 Vlog</text>
+  <text x="52" y="302" font-family="Arial, sans-serif" font-size="24" fill="#E4F1EA">生活方式種草 · 視頻內容</text>
+  <text x="52" y="418" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">meiyi</text>
+  <text x="52" y="456" font-family="Arial, sans-serif" font-size="18" fill="#D5E7DE">Shareable morning-energy narrative</text>
+  <polygon points="676,244 676,310 736,277" fill="#FFFFFF"/>
+</svg>

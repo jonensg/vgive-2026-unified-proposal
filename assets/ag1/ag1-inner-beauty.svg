@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48354E"/>
+      <stop offset="100%" stop-color="#D4A8B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <text x="54" y="176" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">30+ 內服美顏</text>
+  <text x="54" y="236" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">含金量功課</text>
+  <text x="54" y="296" font-family="Arial, sans-serif" font-size="24" fill="#F7E4EA">美顏補劑對比 · 圖文</text>
+  <text x="54" y="418" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">小迪不吃蒜</text>
+  <text x="54" y="456" font-family="Arial, sans-serif" font-size="18" fill="#F9ECF0">Beauty-system narrative with premium positioning</text>
+</svg>

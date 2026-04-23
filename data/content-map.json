@@ -1,0 +1,45 @@
+{
+  "title": "VGive 2026 Unified Web Proposal",
+  "chapters": [
+    {
+      "id": "executive",
+      "label": "Executive Thesis",
+      "slides": [
+        "Cover / executive summary",
+        "Why now / annual growth thesis"
+      ]
+    },
+    {
+      "id": "part1",
+      "label": "Part 1 · Account Operations",
+      "slides": [
+        "Brand positioning",
+        "Content matrix",
+        "Q1 operating plan",
+        "KOC seeding cadence"
+      ]
+    },
+    {
+      "id": "part2",
+      "label": "Part 2 · Official Video",
+      "slides": [
+        "Video production thesis",
+        "Core visual strategy",
+        "Official video content matrix",
+        "AG1 inspiration gallery",
+        "Production roadmap",
+        "Budget and team"
+      ]
+    },
+    {
+      "id": "part3",
+      "label": "Part 3 · ROI Validation",
+      "slides": [
+        "Industry facts and AG1 benchmark",
+        "Scenario ROI model",
+        "12-month growth curve",
+        "Closing verdict"
+      ]
+    }
+  ]
+}

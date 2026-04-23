@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16352B"/>
+      <stop offset="100%" stop-color="#BFA06B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <text x="54" y="168" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">瑜伽 + 控糖 + 內服</text>
+  <text x="54" y="228" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">科學養生方法論</text>
+  <text x="54" y="290" font-family="Arial, sans-serif" font-size="24" fill="#F2E0BD">科學養生敘事 · 高表現樣本</text>
+  <text x="54" y="418" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">Saudade980</text>
+  <text x="54" y="456" font-family="Arial, sans-serif" font-size="18" fill="#E0EFE9">Lifestyle system design rather than one-off selling</text>
+</svg>
